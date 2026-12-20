@@ -1,4 +1,4 @@
-# fspy_auto_addon
+# [fspy_auto_addon](https://dunkyoreo.github.io/fspy_auto_addon/)
 
 **Photo to matching Blender camera, automatically.**
 
@@ -6,7 +6,7 @@ fspy_auto_addon is a Blender add-on. Import a photo and it finds the straight li
 
 > **Not affiliated with fSpy.** fspy_auto_addon was inspired by [fSpy](https://fspy.io), the excellent open-source tool for matching cameras to photos by placing vanishing lines by hand. fspy_auto_addon is an independent project with its own code, and it is not made, endorsed or supported by the fSpy authors.
 
-**Project page:** https://dunkyoreo.github.io/fspy_auto_addon/ 
+**Project page:** [https://dunkyoreo.github.io/fspy_auto_addon/](https://dunkyoreo.github.io/fspy_auto_addon/) 
 
 ## What it is for
 
